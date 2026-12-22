@@ -1,0 +1,15 @@
+# Blockbench
+*.bbmodel.backup
+*.bbproject
+.DS_Store
+
+# Java / Minecraft
+*.class
+*.jar
+*.log
+build/
+out/
+.target/
+
+# OS
+Thumbs.db
