@@ -1,25 +1,31 @@
 {
-  "format_version": "12",
-  "credit": "Vibe - Alien Heart project",
-  "texture_width": 16,
-  "texture_height": 16,
-  "textures": {
-    "heart": {
-      "uv": [
-        0,
-        0
-      ],
-      "uv_size": [
-        16,
-        16
-      ]
-    }
+  "meta": {
+    "format_version": "5.0",
+    "model_format": "free",
+    "box_uv": false
   },
-  "render_order": {},
-  "parent": "",
-  "display": {},
+  "resolution": {
+    "width": 16,
+    "height": 16
+  },
+  "textures": [
+    {
+      "uuid": "a994bff7-3dc5-4f87-8649-105fe15dd898",
+      "name": "heart",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABLklEQVR42o1UWU7DMBT0YZA4RNLsi+0m4ZcrcBi2gliEWARipy3wxw9n4gZDxihVWtwkH5YsZ2beezNPEflrgeA8wRe+sfMzg3sYYGN7c/AR8U0O+VZgdBTWQrEVRPG1AvpzC9nz2JwhFVfFhJwWoIgN3CdKnuDMvKh5uUx+1J3k5FbC2fchoutsYWAboN6rhaHE2ETom3B2PeiPaknE+PKkkdzJtWT/NEZ0lUGQRKBbt0Ox0SSAexBAzUowofRBWw1sOhf5yxjecWiiDC9TeCcR5LS0jmWNkQKsxMMHWVcOL5LBsQo1r8wI7UeO0njQK0AD2zM2bXM/nD2/X8C6IHWE6b0yvnSRTYy2NaWpXJRBq7wKIJmG/qUTdXbgn8X/O6AHbI1GEmD73tz5K/gFQkLvmRPZQ6cAAAAASUVORK5CYII=",
+      "internal": true,
+      "width": 16,
+      "height": 16,
+      "uv_width": 16,
+      "uv_height": 16,
+      "visible": true,
+      "saved": true
+    }
+  ],
   "elements": [
     {
+      "uuid": "4d3b6737-8835-4e1d-a64d-278a5bcc43ec",
+      "type": "cube",
       "name": "body",
       "from": [
         4,
@@ -31,15 +37,16 @@
         12,
         12
       ],
-      "rotation": {
-        "origin": [
-          8,
-          8,
-          8
-        ],
-        "axis": "y",
-        "angle": 0
-      },
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "origin": [
+        8.0,
+        8.0,
+        8.0
+      ],
       "faces": {
         "north": {
           "uv": [
@@ -48,7 +55,7 @@
             16,
             16
           ],
-          "texture": "#heart"
+          "texture": 0
         },
         "east": {
           "uv": [
@@ -57,7 +64,7 @@
             16,
             16
           ],
-          "texture": "#heart"
+          "texture": 0
         },
         "south": {
           "uv": [
@@ -66,7 +73,7 @@
             16,
             16
           ],
-          "texture": "#heart"
+          "texture": 0
         },
         "west": {
           "uv": [
@@ -75,7 +82,7 @@
             16,
             16
           ],
-          "texture": "#heart"
+          "texture": 0
         },
         "up": {
           "uv": [
@@ -84,7 +91,7 @@
             16,
             16
           ],
-          "texture": "#heart"
+          "texture": 0
         },
         "down": {
           "uv": [
@@ -93,12 +100,13 @@
             16,
             16
           ],
-          "texture": "#heart"
+          "texture": 0
         }
-      },
-      "parent": "heart"
+      }
     },
     {
+      "uuid": "f024bd9f-33b0-4e95-b4ef-31573332085b",
+      "type": "cube",
       "name": "lobe_left",
       "from": [
         3,
@@ -110,15 +118,16 @@
         15,
         10
       ],
-      "rotation": {
-        "origin": [
-          8,
-          8,
-          8
-        ],
-        "axis": "y",
-        "angle": 0
-      },
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "origin": [
+        5.5,
+        12.5,
+        7.5
+      ],
       "faces": {
         "north": {
           "uv": [
@@ -127,7 +136,7 @@
             16,
             16
           ],
-          "texture": "#heart"
+          "texture": 0
         },
         "east": {
           "uv": [
@@ -136,7 +145,7 @@
             16,
             16
           ],
-          "texture": "#heart"
+          "texture": 0
         },
         "south": {
           "uv": [
@@ -145,7 +154,7 @@
             16,
             16
           ],
-          "texture": "#heart"
+          "texture": 0
         },
         "west": {
           "uv": [
@@ -154,7 +163,7 @@
             16,
             16
           ],
-          "texture": "#heart"
+          "texture": 0
         },
         "up": {
           "uv": [
@@ -163,7 +172,7 @@
             16,
             16
           ],
-          "texture": "#heart"
+          "texture": 0
         },
         "down": {
           "uv": [
@@ -172,12 +181,13 @@
             16,
             16
           ],
-          "texture": "#heart"
+          "texture": 0
         }
-      },
-      "parent": "heart"
+      }
     },
     {
+      "uuid": "a4c0272f-af43-4b76-a705-f2beae605001",
+      "type": "cube",
       "name": "lobe_right",
       "from": [
         8,
@@ -189,15 +199,16 @@
         15,
         13
       ],
-      "rotation": {
-        "origin": [
-          8,
-          8,
-          8
-        ],
-        "axis": "y",
-        "angle": 0
-      },
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "origin": [
+        10.5,
+        12.5,
+        10.5
+      ],
       "faces": {
         "north": {
           "uv": [
@@ -206,7 +217,7 @@
             16,
             16
           ],
-          "texture": "#heart"
+          "texture": 0
         },
         "east": {
           "uv": [
@@ -215,7 +226,7 @@
             16,
             16
           ],
-          "texture": "#heart"
+          "texture": 0
         },
         "south": {
           "uv": [
@@ -224,7 +235,7 @@
             16,
             16
           ],
-          "texture": "#heart"
+          "texture": 0
         },
         "west": {
           "uv": [
@@ -233,7 +244,7 @@
             16,
             16
           ],
-          "texture": "#heart"
+          "texture": 0
         },
         "up": {
           "uv": [
@@ -242,7 +253,7 @@
             16,
             16
           ],
-          "texture": "#heart"
+          "texture": 0
         },
         "down": {
           "uv": [
@@ -251,12 +262,13 @@
             16,
             16
           ],
-          "texture": "#heart"
+          "texture": 0
         }
-      },
-      "parent": "heart"
+      }
     },
     {
+      "uuid": "5a4c2d7d-4cee-4f06-9d6d-c3c23f6ee50b",
+      "type": "cube",
       "name": "tip",
       "from": [
         6,
@@ -268,15 +280,16 @@
         5,
         10
       ],
-      "rotation": {
-        "origin": [
-          8,
-          8,
-          8
-        ],
-        "axis": "y",
-        "angle": 0
-      },
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "origin": [
+        8.0,
+        3.0,
+        8.0
+      ],
       "faces": {
         "north": {
           "uv": [
@@ -285,7 +298,7 @@
             16,
             16
           ],
-          "texture": "#heart"
+          "texture": 0
         },
         "east": {
           "uv": [
@@ -294,7 +307,7 @@
             16,
             16
           ],
-          "texture": "#heart"
+          "texture": 0
         },
         "south": {
           "uv": [
@@ -303,7 +316,7 @@
             16,
             16
           ],
-          "texture": "#heart"
+          "texture": 0
         },
         "west": {
           "uv": [
@@ -312,7 +325,7 @@
             16,
             16
           ],
-          "texture": "#heart"
+          "texture": 0
         },
         "up": {
           "uv": [
@@ -321,7 +334,7 @@
             16,
             16
           ],
-          "texture": "#heart"
+          "texture": 0
         },
         "down": {
           "uv": [
@@ -330,122 +343,164 @@
             16,
             16
           ],
-          "texture": "#heart"
+          "texture": 0
         }
-      },
-      "parent": "heart"
+      }
     }
   ],
-  "outliner": [
+  "groups": [
     {
+      "uuid": "9223afb4-f8c3-4c1d-b041-c7748ec4e589",
       "name": "heart",
-      "type": "bone",
       "origin": [
         8,
         7,
         8
       ],
-      "children": [
+      "rotation": [
         0,
-        1,
-        2,
-        3
+        0,
+        0
       ]
     }
   ],
-  "animations": {
-    "heartbeat": {
-      "loop": true,
+  "outliner": [
+    {
+      "uuid": "9223afb4-f8c3-4c1d-b041-c7748ec4e589",
+      "isOpen": true,
+      "children": [
+        "4d3b6737-8835-4e1d-a64d-278a5bcc43ec",
+        "f024bd9f-33b0-4e95-b4ef-31573332085b",
+        "a4c0272f-af43-4b76-a705-f2beae605001",
+        "5a4c2d7d-4cee-4f06-9d6d-c3c23f6ee50b"
+      ]
+    }
+  ],
+  "animations": [
+    {
+      "uuid": "64c3690d-27e7-48c3-a617-dd59ec1712f1",
+      "name": "heartbeat",
+      "loop": "loop",
       "length": 40,
-      "bones": {
+      "animators": {
         "heart": {
-          "scale": [
-            [
-              0,
-              [
-                1,
-                1,
-                1
+          "type": "bone",
+          "keyframes": [
+            {
+              "channel": "scale",
+              "time": 0,
+              "data_points": [
+                {
+                  "x": "1",
+                  "y": "1",
+                  "z": "1"
+                }
               ]
-            ],
-            [
-              8,
-              [
-                1.18,
-                1.18,
-                1.18
+            },
+            {
+              "channel": "scale",
+              "time": 8,
+              "data_points": [
+                {
+                  "x": "1.18",
+                  "y": "1.18",
+                  "z": "1.18"
+                }
               ]
-            ],
-            [
-              16,
-              [
-                1,
-                1,
-                1
+            },
+            {
+              "channel": "scale",
+              "time": 16,
+              "data_points": [
+                {
+                  "x": "1",
+                  "y": "1",
+                  "z": "1"
+                }
               ]
-            ],
-            [
-              22,
-              [
-                1.1,
-                1.1,
-                1.1
+            },
+            {
+              "channel": "scale",
+              "time": 22,
+              "data_points": [
+                {
+                  "x": "1.1",
+                  "y": "1.1",
+                  "z": "1.1"
+                }
               ]
-            ],
-            [
-              30,
-              [
-                1,
-                1,
-                1
+            },
+            {
+              "channel": "scale",
+              "time": 30,
+              "data_points": [
+                {
+                  "x": "1",
+                  "y": "1",
+                  "z": "1"
+                }
               ]
-            ],
-            [
-              40,
-              [
-                1,
-                1,
-                1
+            },
+            {
+              "channel": "scale",
+              "time": 40,
+              "data_points": [
+                {
+                  "x": "1",
+                  "y": "1",
+                  "z": "1"
+                }
               ]
-            ]
+            }
           ]
         }
       }
     },
-    "idle_float": {
-      "loop": true,
+    {
+      "uuid": "325af149-5d1f-4e83-b95e-7e8bb509f1f2",
+      "name": "idle_float",
+      "loop": "loop",
       "length": 60,
-      "bones": {
+      "animators": {
         "heart": {
-          "position": [
-            [
-              0,
-              [
-                0,
-                0,
-                0
+          "type": "bone",
+          "keyframes": [
+            {
+              "channel": "position",
+              "time": 0,
+              "data_points": [
+                {
+                  "x": "0",
+                  "y": "0",
+                  "z": "0"
+                }
               ]
-            ],
-            [
-              30,
-              [
-                0,
-                1,
-                0
+            },
+            {
+              "channel": "position",
+              "time": 30,
+              "data_points": [
+                {
+                  "x": "0",
+                  "y": "1",
+                  "z": "0"
+                }
               ]
-            ],
-            [
-              60,
-              [
-                0,
-                0,
-                0
+            },
+            {
+              "channel": "position",
+              "time": 60,
+              "data_points": [
+                {
+                  "x": "0",
+                  "y": "0",
+                  "z": "0"
+                }
               ]
-            ]
+            }
           ]
         }
       }
     }
-  },
-  "selected_sides": {}
+  ]
 }

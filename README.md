@@ -31,8 +31,11 @@ textures/
 
 ## Cómo usarlo
 
-1. Abre [blockbench.net](https://www.blockbench.net) y carga cada `.bbmodel`.
-2. En la pestaña de texturas, asigna cada variable de textura al PNG correspondiente de `textures/`.
-3. Exporta el modelo que necesites. Ten en cuenta que en **Java Edition** los modelos 3D
+1. Abre [blockbench.net](https://www.blockbench.net) o la app de **Blockbench 5.x** y carga cada `.bbmodel`.
+   Los archivos usan el formato de proyecto 5.0 de Blockbench.
+2. Las **texturas van incrustadas** dentro de cada `.bbmodel`, así que se cargan solas al abrirlo.
+   Los PNG sueltos de `textures/` están disponibles por si quieres reemplazarlas o exportarlas.
+3. En el corazón alienígena, las animaciones `heartbeat` e `idle_float` están en la pestaña de animación.
+4. Exporta el modelo que necesites. Ten en cuenta que en **Java Edition** los modelos 3D
    personalizados requieren un mod que los cargue (un resource pack normal solo admite
    bloques/items con forma de cubo).
